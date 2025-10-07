@@ -1,0 +1,4 @@
+magazine,20315,magTest,Meme,46,0
+dvd,20903,DvdTest,JKRowling,123,1
+book,2530,Testbook,vathanak,897,0
+book,479116389,The Pragmatic Programmer,Andrew Hunt,2,1
